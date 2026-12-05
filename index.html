@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>tatoomy · 타투 스튜디오</title>
-  <meta name="description" content="tatoomy - 라인워크부터 블랙워크까지, 당신의 이야기를 새기는 타투. 플래시·도안 상담·예약 안내." />
+  <title>타투미 tatoomy | 파인라인·레터링·블랙워크 타투</title>
+  <meta name="description" content="타투미(tatoomy)는 파인라인, 레터링, 블랙워크를 작업하는 타투 스튜디오입니다. 작업 포트폴리오와 플래시 도안을 보고 1:1 상담·예약 방법을 확인하세요." />
   <meta name="theme-color" content="#0d0d0f" />
   <link rel="canonical" href="https://www.tatoo.my/" />
   <!-- OG / 소셜 미리보기 -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.tatoo.my/" />
   <meta property="og:site_name" content="tatoomy" />
-  <meta property="og:title" content="tatoomy · 타투 스튜디오" />
-  <meta property="og:description" content="라인워크부터 블랙워크까지, 당신의 이야기를 새기는 타투. 플래시·도안 상담·예약 안내." />
+  <meta property="og:title" content="타투미 tatoomy | 파인라인·레터링·블랙워크 타투" />
+  <meta property="og:description" content="타투미(tatoomy)는 파인라인, 레터링, 블랙워크를 작업하는 타투 스튜디오입니다. 작업 포트폴리오와 플래시 도안을 보고 1:1 상담·예약 방법을 확인하세요." />
   <meta property="og:image" content="https://tatoo.my/images/uploads/hero.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="tatoomy · 타투 스튜디오" />
-  <meta name="twitter:description" content="라인워크부터 블랙워크까지, 당신의 이야기를 새기는 타투. 플래시·도안 상담·예약 안내." />
+  <meta name="twitter:title" content="타투미 tatoomy | 파인라인·레터링·블랙워크 타투" />
+  <meta name="twitter:description" content="타투미(tatoomy)는 파인라인, 레터링, 블랙워크를 작업하는 타투 스튜디오입니다. 작업 포트폴리오와 플래시 도안을 보고 1:1 상담·예약 방법을 확인하세요." />
   <meta name="twitter:image" content="https://tatoo.my/images/uploads/hero.jpg" />
   <link rel="preload" as="image" href="images/uploads/hero.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -136,7 +136,7 @@
       <div class="flash-head-inner">
         <div>
           <p class="section-label">FLASH</p>
-          <h2 class="section-title">지금 바로 할 수 있는 도안</h2>
+          <h2 class="section-title">예약 가능한 플래시 타투 도안</h2>
           <p class="flash-desc">도안이 완성되어 있어 당일·단기 예약이 가능합니다. 선착순으로 마감됩니다.</p>
         </div>
         <a href="#contact" class="flash-all-btn">예약 문의 →</a>
@@ -149,7 +149,7 @@
   <section class="portfolio section" id="portfolio">
     <div class="section-head center reveal">
       <p class="section-label">PORTFOLIO</p>
-      <h2 class="section-title">작업물</h2>
+      <h2 class="section-title">타투 포트폴리오</h2>
     </div>
     <div class="filters reveal" id="filters">
       <button class="filter active" data-filter="all">전체</button>
@@ -371,7 +371,15 @@
 
   <!-- 기본값(폴백) → CMS가 관리하는 settings.json 으로 덮어쓴 뒤 앱 실행 -->
   <script src="js/site-config.js?v=20260624"></script>
-  <script type="application/ld+json" id="structuredData"></script>
+  <script type="application/ld+json" id="structuredData">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "tatoomy",
+      "alternateName": "타투미",
+      "url": "https://www.tatoo.my/"
+    }
+  </script>
   <script>
     (function () {
       function run() { var s = document.createElement("script"); s.src = "js/main.js?v=20260624c"; document.body.appendChild(s); }
